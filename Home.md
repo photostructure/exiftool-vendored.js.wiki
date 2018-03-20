@@ -6,4 +6,6 @@
 
 **Please note:** only the tags found in these ~3k of images are included in [Tags.ts](https://github.com/mceachen/exiftool-vendored.js/blob/master/src/Tags.ts).
 
-If you find that you're missing tags, feel free to submit a pull request that adds a tags-only file to the [examples](https://github.com/mceachen/exiftool-vendored.js/tree/master/examples) directory, and I can rebuild the tags file, including the new tags.
+If you find that you're missing tags, feel free to submit a pull request that adds a tags-only* file to the [examples](https://github.com/mceachen/exiftool-vendored.js/tree/master/examples) directory, and I can rebuild the tags file, including the new tags.
+
+\* By "tags-only", I ask that you strip the file of content other than the metadata headers, if that's possible, in the interests of keeping the source tree reasonably small.
