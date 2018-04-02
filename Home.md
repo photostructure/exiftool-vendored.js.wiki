@@ -9,3 +9,7 @@
 If you find that you're missing tags, feel free to submit a pull request that adds a tags-only* file to the [examples](https://github.com/mceachen/exiftool-vendored.js/tree/master/examples) directory, and I can rebuild the tags file, including the new tags.
 
 \* By "tags-only", I ask that you strip the file of content other than the metadata headers, if that's possible, in the interests of keeping the source tree reasonably small.
+
+## How do you make this work with [electron](https://electronjs.org/)?
+
+This package will spawn `exiftool` external processeses, which means the `exiftool-vendored.pl` and `exiftool-vendored.exe` packages should be included in your asar exclusions. Note also that `__dirname` while within an asar package after webpacking will be invalid.
