@@ -13,3 +13,7 @@ If you find that you're missing tags, feel free to submit a pull request that ad
 ## How do you make this work with [electron](https://electronjs.org/)?
 
 This package will spawn `exiftool` external processeses, which means the `exiftool-vendored.pl` and `exiftool-vendored.exe` packages should be included in your asar exclusions. Note also that `__dirname` while within an asar package after webpacking will be invalid. (See [#17](https://github.com/mceachen/exiftool-vendored.js/issues/17#issuecomment-370514323))
+
+## I've got a webpack error
+
+As with all native modules, make sure you add `node_modules/exiftool-vendored.*` to your [externals](https://webpack.js.org/configuration/externals/#src/components/Sidebar/Sidebar.jsx)
