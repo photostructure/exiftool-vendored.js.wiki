@@ -16,4 +16,4 @@ This package will spawn `exiftool` external processeses, which means the `exifto
 
 ## I've got a webpack error
 
-As with all native modules, make sure you add `node_modules/exiftool-vendored.*` to your [externals](https://webpack.js.org/configuration/externals/#src/components/Sidebar/Sidebar.jsx)
+As with all native modules, make sure you add `node_modules/exiftool-vendored.*` to your [externals](https://webpack.js.org/configuration/externals/#src/components/Sidebar/Sidebar.jsx). See [webpack-node-externals](https://github.com/liady/webpack-node-externals).
