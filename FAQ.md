@@ -1,5 +1,3 @@
-# FAQ
-
 ## Where do you get your tag entries from?
 
 [Tags.ts](https://github.com/mceachen/exiftool-vendored.js/blob/master/src/Tags.ts) is created by the npm `mktags` script. The samples I've run it against come from a cached copy of [ExifTool's samples](http://owl.phy.queensu.ca/~phil/exiftool/sample_images.html). These files have all the metadata of the original files, but the images or videos are replaced with a 1x1 pixel image.
