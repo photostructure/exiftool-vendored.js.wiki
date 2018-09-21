@@ -8,7 +8,13 @@
 
 If you find that you're missing tags, feel free to submit a pull request that adds a tags-only* file to the [examples](https://github.com/mceachen/exiftool-vendored.js/tree/master/examples) directory, and I can rebuild the tags file, including the new tags.
 
-\* By "tags-only", I ask that you strip the file of content other than the metadata headers, if that's possible, in the interests of keeping the source tree reasonably small.
+\* By "tags-only", I ask that you strip the file of content other than the metadata headers, if that's possible, in the interests of keeping the source tree reasonably small. See other test images for examples.
+
+## I'd like to run an ExifTool command over all the files in my folder directory
+
+Before you embark on this journey, make sure you've read ExifTool's Fine Documentation, especially [item #3 on this page](https://sno.phy.queensu.ca/~phil/exiftool/mistakes.html). What you want done could very well be a (short!) single exiftool command.
+
+[See this conversation for more details](https://github.com/mceachen/exiftool-vendored.js/issues/35#issuecomment-423274627).
 
 ## How do you make this work with [electron](https://electronjs.org/)?
 
