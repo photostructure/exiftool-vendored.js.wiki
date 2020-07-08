@@ -20,18 +20,18 @@ Electron is notoriously brittle and buggy, and is not officially supported by th
 
 If you're still anxious to try, here are some things to keep in mind:
 
-1. Note that this package will spawn `exiftool` external processes, which means the `exiftool-vendored.pl` and `exiftool-vendored.exe` packages should be included in your [asarUnpack](https://www.electron.build/configuration/configuration.html#overridable-per-platform-options). SmartUnpack might work, but if it doesn't use a pattern like `node_modules/{exiftool-vendored.*}/**/*`.
+1. Note that this package will spawn `exiftool` external processes, which means the `exiftool-vendored.pl` and `exiftool-vendored.exe` packages should be included in your [asarUnpack](https://www.electron.build/configuration/configuration.html#overridable-per-platform-options). SmartUnpack will not work. Use a pattern like `node_modules/exiftool-vendored.*/**/*`.
 
-2. If you're requiring `exiftool-vendored` from within a webview, [you're gonna have a bad time](https://www.youtube.com/watch?v=ynxPshq8ERo). Many things won't work due to a lack of node compatibility within electron.
+2. This is a backend module. Using `exiftool-vendored` from within a webview won't work.
 
 3. `__dirname` at runtime from within an asar package after webpacking will be invalid, so don't rely on that.
 
-See [#17](https://github.com/mceachen/exiftool-vendored.js/issues/17#issuecomment-370514323) and [#47](https://github.com/mceachen/exiftool-vendored.js/issues/47).
+See [#17](https://github.com/mceachen/exiftool-vendored.js/issues/17#issuecomment-370514323) and [#47](https://github.com/mceachen/exiftool-vendored.js/issues/47) for more context.
 
 ## I've got a webpack error
 
 As with all native modules, make sure you add `node_modules/exiftool-vendored.*` to your [externals](https://webpack.js.org/configuration/externals/#src/components/Sidebar/Sidebar.jsx). See [webpack-node-externals](https://github.com/liady/webpack-node-externals).
 
-## How do I use a config file?
+## How do I use an ExifTool config file?
 
 Update your [exiftoolArgs](https://github.com/mceachen/exiftool-vendored.js/issues/27#issuecomment-4139).
