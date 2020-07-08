@@ -8,7 +8,7 @@ If you find that you're missing tags, feel free to submit a pull request that ad
 
 \* By "tags-only", I ask that you strip the file of content other than the metadata headers, if that's possible, in the interests of keeping the source tree reasonably small. See other test images for examples.
 
-## I'd like to run an ExifTool command over all the files in my folder directory
+## I'd like to run ExifTool on all the files in a directory hierarchy
 
 Before you embark on this journey, make sure you've read ExifTool's Fine Documentation, especially [item #3 on this page](https://sno.phy.queensu.ca/~phil/exiftool/mistakes.html). What you want done could very well be a (short!) single exiftool command.
 
