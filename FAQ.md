@@ -32,6 +32,14 @@ See [#17](https://github.com/mceachen/exiftool-vendored.js/issues/17#issuecommen
 
 As with all native modules, make sure you add `node_modules/exiftool-vendored.*` to your [externals](https://webpack.js.org/configuration/externals/#src/components/Sidebar/Sidebar.jsx). See [webpack-node-externals](https://github.com/liady/webpack-node-externals).
 
+## I want to use this package with AWS Lambda
+
+Apologies, but AWS Lambda isn't supported. See these threads for more context:
+
+https://github.com/photostructure/exiftool-vendored.js/issues/69#issuecomment-562717252
+
+https://github.com/photostructure/exiftool-vendored.js/issues/53
+
 ## How do I use an ExifTool config file?
 
 Update your [exiftoolArgs](https://github.com/mceachen/exiftool-vendored.js/issues/27#issuecomment-4139).
